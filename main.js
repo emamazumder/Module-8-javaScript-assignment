@@ -52,3 +52,11 @@ function sum (...number) {
     return result;
 }
 console.log(sum(10,20,30));
+
+
+// 6. Hoisting
+
+console.log(a);
+var a = 10;
+The output of this code will be undefined
+
